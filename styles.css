@@ -1,0 +1,96 @@
+﻿/* tipografa general */
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    margin: 0;
+    padding: 0;
+    color: black;
+}
+
+/* tabla del formulario */
+.formulario-sucursal {
+    width: 100%;
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    border-collapse: collapse;
+}
+
+/* títulos grandes y subtítulos */
+.titulo-grupo {
+    font-weight: bold;
+    font-size: 30px;
+    text-align: center;
+    padding: 15px;
+}
+
+.subtitulo-formulario {
+    font-weight: bold;
+    font-size: 20px;
+    padding: 8px 10px;
+}
+
+/* etiquetas de cada campo */
+.label-campo {
+    font-weight: bold;
+    font-size: 16px;
+    padding: 8px 10px;
+    vertical-align: middle;
+    width: 150px;
+}
+
+/* espacios entre columnas */
+.input-campo, .espaciador, .espaciador-pequeno {
+    width: 10px; /* se puede ajustar según necesidad */
+}
+
+/* inputs, textarea y dropdown */
+input[type="text"], textarea, select, .form-control {
+    padding: 8px 10px;
+    margin: 4px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+/* boton de accion */
+.boton-campo input[type="submit"], .boton-campo button, .btn {
+    background-color: #007bff;
+    color: white;
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+    .boton-campo input[type="submit"]:hover, .boton-campo button:hover, .btn:hover {
+        background-color: #0056b3;
+    }
+
+/* labels de error */
+label[forecolor="red"], .error {
+    color: #dc3545;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* mensaje de exito */
+#lblMensaje {
+    color: #28a745;
+    font-weight: bold;
+    margin-top: 10px;
+    display: block;
+}
+
+/* altura de filas */
+tr {
+    height: 40px;
+}
